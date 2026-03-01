@@ -1,0 +1,5 @@
+{
+  "model_type": "RandomForestRegressor",
+  "metric": "RMSLE",
+  "competition": "House Prices - Advanced Regression Techniques"
+}
